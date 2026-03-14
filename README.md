@@ -17,20 +17,18 @@
 
 ## 설치
 
+프로젝트의 `.claude/plugins/` 디렉토리에 clone합니다:
+
 ```bash
-# 프로젝트 루트에서
-cp -r api-lifecycle .claude/plugins/api-lifecycle
+git clone https://github.com/wowoyong/claude-plugin-api-lifecycle.git .claude/plugins/api-lifecycle
 ```
 
-또는 `.claude/settings.json`에 플러그인 경로를 추가합니다:
+### 업데이트
 
-```json
-{
-  "plugins": [
-    "./api-lifecycle"
-  ]
-}
+```bash
+cd .claude/plugins/api-lifecycle && git pull
 ```
+
 
 ## 사용법
 
